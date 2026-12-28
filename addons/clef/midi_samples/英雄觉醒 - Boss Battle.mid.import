@@ -1,0 +1,14 @@
+[remap]
+
+importer="clef"
+type="MidiResource"
+uid="uid://bwynqfwu4waxt"
+path="res://.godot/imported/英雄觉醒 - Boss Battle.mid-35af7449a55831c0214d451f1910ef8f.tres"
+
+[deps]
+
+source_file="res://addons/clef/midi_samples/英雄觉醒 - Boss Battle.mid"
+dest_files=["res://.godot/imported/英雄觉醒 - Boss Battle.mid-35af7449a55831c0214d451f1910ef8f.tres"]
+
+[params]
+

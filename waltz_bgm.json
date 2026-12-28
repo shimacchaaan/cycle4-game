@@ -1,0 +1,157 @@
+{
+  "format_version": "2.0",
+  "tempo": 110,
+  "tempo_changes": [
+    {
+      "bpm": 110,
+      "time": 0.0
+    }
+  ],
+  "timebase": 9600,
+  "tracks": [
+    {
+      "channel": 9,
+      "instrument": 0,
+      "name": "Waltz_3_4_Drums",
+      "notes": [
+        { "start": 0.0, "duration": 0.3, "pitch": 37, "velocity": 75 },
+        { "start": 1.0, "duration": 0.2, "pitch": 42, "velocity": 50 },
+        { "start": 2.0, "duration": 0.2, "pitch": 42, "velocity": 50 },
+
+        { "start": 3.0, "duration": 0.3, "pitch": 37, "velocity": 75 },
+        { "start": 4.0, "duration": 0.2, "pitch": 42, "velocity": 50 },
+        { "start": 5.0, "duration": 0.2, "pitch": 42, "velocity": 50 },
+
+        { "start": 6.0, "duration": 0.3, "pitch": 37, "velocity": 75 },
+        { "start": 7.0, "duration": 0.2, "pitch": 42, "velocity": 50 },
+        { "start": 8.0, "duration": 0.2, "pitch": 42, "velocity": 50 },
+
+        { "start": 9.0, "duration": 0.3, "pitch": 37, "velocity": 75 },
+        { "start": 10.0, "duration": 0.2, "pitch": 42, "velocity": 50 },
+        { "start": 11.0, "duration": 0.2, "pitch": 42, "velocity": 50 },
+
+        { "start": 12.0, "duration": 0.3, "pitch": 37, "velocity": 80 },
+        { "start": 13.0, "duration": 0.2, "pitch": 42, "velocity": 55 },
+        { "start": 14.0, "duration": 0.2, "pitch": 42, "velocity": 55 },
+
+        { "start": 15.0, "duration": 0.3, "pitch": 37, "velocity": 80 },
+        { "start": 16.0, "duration": 0.2, "pitch": 42, "velocity": 55 },
+        { "start": 17.0, "duration": 0.2, "pitch": 42, "velocity": 55 },
+
+        { "start": 18.0, "duration": 0.3, "pitch": 37, "velocity": 80 },
+        { "start": 19.0, "duration": 0.2, "pitch": 42, "velocity": 55 },
+        { "start": 20.0, "duration": 0.2, "pitch": 42, "velocity": 55 },
+
+        { "start": 21.0, "duration": 0.3, "pitch": 37, "velocity": 85 },
+        { "start": 22.0, "duration": 0.2, "pitch": 42, "velocity": 60 },
+        { "start": 23.0, "duration": 0.2, "pitch": 42, "velocity": 60 }
+      ]
+    },
+    {
+      "channel": 1,
+      "instrument": 6,
+      "name": "Harpsichord_Bass",
+      "notes": [
+        { "start": 0.0, "duration": 2.8, "pitch": 65, "velocity": 70 },
+        { "start": 3.0, "duration": 2.8, "pitch": 64, "velocity": 70 },
+        { "start": 6.0, "duration": 2.8, "pitch": 62, "velocity": 70 },
+        { "start": 9.0, "duration": 2.8, "pitch": 60, "velocity": 70 },
+        { "start": 12.0, "duration": 2.8, "pitch": 65, "velocity": 72 },
+        { "start": 15.0, "duration": 2.8, "pitch": 64, "velocity": 72 },
+        { "start": 18.0, "duration": 2.8, "pitch": 62, "velocity": 72 },
+        { "start": 21.0, "duration": 2.8, "pitch": 60, "velocity": 75 }
+      ]
+    },
+    {
+      "channel": 2,
+      "instrument": 6,
+      "name": "Harpsichord_Chords",
+      "notes": [
+        { "start": 1.0, "duration": 0.9, "pitch": 77, "velocity": 65 },
+        { "start": 1.0, "duration": 0.9, "pitch": 81, "velocity": 65 },
+        { "start": 2.0, "duration": 0.9, "pitch": 77, "velocity": 60 },
+        { "start": 2.0, "duration": 0.9, "pitch": 81, "velocity": 60 },
+
+        { "start": 4.0, "duration": 0.9, "pitch": 76, "velocity": 65 },
+        { "start": 4.0, "duration": 0.9, "pitch": 79, "velocity": 65 },
+        { "start": 5.0, "duration": 0.9, "pitch": 76, "velocity": 60 },
+        { "start": 5.0, "duration": 0.9, "pitch": 79, "velocity": 60 },
+
+        { "start": 7.0, "duration": 0.9, "pitch": 74, "velocity": 65 },
+        { "start": 7.0, "duration": 0.9, "pitch": 77, "velocity": 65 },
+        { "start": 8.0, "duration": 0.9, "pitch": 74, "velocity": 60 },
+        { "start": 8.0, "duration": 0.9, "pitch": 77, "velocity": 60 },
+
+        { "start": 10.0, "duration": 0.9, "pitch": 72, "velocity": 65 },
+        { "start": 10.0, "duration": 0.9, "pitch": 76, "velocity": 65 },
+        { "start": 11.0, "duration": 0.9, "pitch": 72, "velocity": 60 },
+        { "start": 11.0, "duration": 0.9, "pitch": 76, "velocity": 60 },
+
+        { "start": 13.0, "duration": 0.9, "pitch": 77, "velocity": 68 },
+        { "start": 13.0, "duration": 0.9, "pitch": 81, "velocity": 68 },
+        { "start": 14.0, "duration": 0.9, "pitch": 77, "velocity": 63 },
+        { "start": 14.0, "duration": 0.9, "pitch": 81, "velocity": 63 },
+
+        { "start": 16.0, "duration": 0.9, "pitch": 76, "velocity": 68 },
+        { "start": 16.0, "duration": 0.9, "pitch": 79, "velocity": 68 },
+        { "start": 17.0, "duration": 0.9, "pitch": 76, "velocity": 63 },
+        { "start": 17.0, "duration": 0.9, "pitch": 79, "velocity": 63 },
+
+        { "start": 19.0, "duration": 0.9, "pitch": 74, "velocity": 68 },
+        { "start": 19.0, "duration": 0.9, "pitch": 77, "velocity": 68 },
+        { "start": 20.0, "duration": 0.9, "pitch": 74, "velocity": 63 },
+        { "start": 20.0, "duration": 0.9, "pitch": 77, "velocity": 63 },
+
+        { "start": 22.0, "duration": 0.9, "pitch": 72, "velocity": 70 },
+        { "start": 22.0, "duration": 0.9, "pitch": 76, "velocity": 70 },
+        { "start": 23.0, "duration": 0.9, "pitch": 72, "velocity": 65 },
+        { "start": 23.0, "duration": 0.9, "pitch": 76, "velocity": 65 }
+      ]
+    },
+    {
+      "channel": 3,
+      "instrument": 6,
+      "name": "Harpsichord_Melody_Harmonized",
+      "notes": [
+        { "start": 0.0, "duration": 0.8, "pitch": 89, "velocity": 80 },
+        { "start": 1.0, "duration": 0.8, "pitch": 88, "velocity": 75 },
+        { "start": 2.0, "duration": 0.8, "pitch": 86, "velocity": 75 },
+
+        { "start": 3.0, "duration": 1.8, "pitch": 84, "velocity": 85 },
+        { "start": 6.0, "duration": 0.8, "pitch": 86, "velocity": 80 },
+        { "start": 7.0, "duration": 0.8, "pitch": 88, "velocity": 80 },
+        { "start": 8.0, "duration": 1.8, "pitch": 89, "velocity": 82 },
+
+        { "start": 12.0, "duration": 0.8, "pitch": 89, "velocity": 82 },
+        { "start": 13.0, "duration": 0.8, "pitch": 91, "velocity": 85 },
+        { "start": 14.0, "duration": 0.8, "pitch": 89, "velocity": 85 },
+        { "start": 15.0, "duration": 1.8, "pitch": 84, "velocity": 90 },
+        { "start": 18.0, "duration": 0.8, "pitch": 86, "velocity": 85 },
+        { "start": 19.0, "duration": 0.8, "pitch": 84, "velocity": 82 },
+        { "start": 20.0, "duration": 0.8, "pitch": 81, "velocity": 80 },
+        { "start": 21.0, "duration": 2.8, "pitch": 84, "velocity": 92 }
+      ]
+    },
+    {
+      "channel": 4,
+      "instrument": 6,
+      "name": "Harpsichord_Canon_Voice",
+      "notes": [
+        { "start": 3.0, "duration": 0.8, "pitch": 77, "velocity": 65 },
+        { "start": 4.0, "duration": 0.8, "pitch": 76, "velocity": 62 },
+        { "start": 5.0, "duration": 0.8, "pitch": 74, "velocity": 62 },
+        { "start": 6.0, "duration": 1.8, "pitch": 72, "velocity": 70 },
+        { "start": 9.0, "duration": 0.8, "pitch": 74, "velocity": 68 },
+        { "start": 10.0, "duration": 0.8, "pitch": 76, "velocity": 68 },
+        { "start": 11.0, "duration": 1.8, "pitch": 77, "velocity": 72 },
+
+        { "start": 15.0, "duration": 0.8, "pitch": 77, "velocity": 68 },
+        { "start": 16.0, "duration": 0.8, "pitch": 79, "velocity": 70 },
+        { "start": 17.0, "duration": 0.8, "pitch": 77, "velocity": 68 },
+        { "start": 18.0, "duration": 1.8, "pitch": 72, "velocity": 75 },
+        { "start": 21.0, "duration": 0.8, "pitch": 74, "velocity": 72 },
+        { "start": 22.0, "duration": 1.8, "pitch": 72, "velocity": 72 }
+      ]
+    }
+  ]
+}
