@@ -1,0 +1,616 @@
+[gd_resource type="Resource" script_class="MidiResource" format=3]
+
+[ext_resource type="Script" uid="uid://bn17trpusq8ta" path="res://addons/clef/midi_resource.gd" id="1_ejady"]
+[ext_resource type="Script" uid="uid://d3w2mtlxd722i" path="res://addons/clef/midi_resources/track_resource.gd" id="2_2nkai"]
+[ext_resource type="Script" uid="uid://bpggrhotcxwm2" path="res://addons/clef/midi_resources/note_resource.gd" id="3_kt54i"]
+
+[sub_resource type="Resource" id="Resource_hn1d7"]
+script = ExtResource("3_kt54i")
+pitch = 62
+start_ticks = 480
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_4tjiv"]
+script = ExtResource("3_kt54i")
+pitch = 65
+start_ticks = 720
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_vgjqd"]
+script = ExtResource("3_kt54i")
+pitch = 69
+start_ticks = 960
+duration_ticks = 960
+
+[sub_resource type="Resource" id="Resource_rqnbj"]
+script = ExtResource("3_kt54i")
+pitch = 69
+start_ticks = 1920
+duration_ticks = 240
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_5dcem"]
+script = ExtResource("3_kt54i")
+pitch = 67
+start_ticks = 2160
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_6crsc"]
+script = ExtResource("3_kt54i")
+pitch = 65
+start_ticks = 2400
+duration_ticks = 360
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_v4mad"]
+script = ExtResource("3_kt54i")
+pitch = 64
+start_ticks = 2760
+duration_ticks = 120
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_yilxn"]
+script = ExtResource("3_kt54i")
+pitch = 62
+start_ticks = 2880
+
+[sub_resource type="Resource" id="Resource_ei1gq"]
+script = ExtResource("3_kt54i")
+pitch = 62
+start_ticks = 3840
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_x2tld"]
+script = ExtResource("3_kt54i")
+pitch = 65
+start_ticks = 4320
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_trok1"]
+script = ExtResource("3_kt54i")
+pitch = 67
+start_ticks = 4800
+duration_ticks = 240
+
+[sub_resource type="Resource" id="Resource_rx3ok"]
+script = ExtResource("3_kt54i")
+pitch = 69
+start_ticks = 5040
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_57xaf"]
+script = ExtResource("3_kt54i")
+pitch = 72
+start_ticks = 5280
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_falav"]
+script = ExtResource("3_kt54i")
+pitch = 74
+start_ticks = 5760
+duration_ticks = 240
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_sqe24"]
+script = ExtResource("3_kt54i")
+pitch = 72
+start_ticks = 6000
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_s4b1g"]
+script = ExtResource("3_kt54i")
+pitch = 69
+start_ticks = 6240
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_qfqit"]
+script = ExtResource("3_kt54i")
+pitch = 67
+start_ticks = 6480
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_5305f"]
+script = ExtResource("3_kt54i")
+pitch = 65
+start_ticks = 6720
+duration_ticks = 240
+
+[sub_resource type="Resource" id="Resource_h78ij"]
+script = ExtResource("3_kt54i")
+pitch = 64
+start_ticks = 6960
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_l2bb6"]
+script = ExtResource("3_kt54i")
+pitch = 62
+start_ticks = 7200
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_41gwx"]
+script = ExtResource("3_kt54i")
+pitch = 62
+start_ticks = 7680
+duration_ticks = 360
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_aunbo"]
+script = ExtResource("3_kt54i")
+pitch = 65
+start_ticks = 8040
+duration_ticks = 120
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_3gcg1"]
+script = ExtResource("3_kt54i")
+pitch = 69
+start_ticks = 8160
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_f7h81"]
+script = ExtResource("3_kt54i")
+pitch = 67
+start_ticks = 8400
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_3mvjl"]
+script = ExtResource("3_kt54i")
+pitch = 65
+start_ticks = 8640
+
+[sub_resource type="Resource" id="Resource_6ewfd"]
+script = ExtResource("3_kt54i")
+pitch = 64
+start_ticks = 9120
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_3j7v2"]
+script = ExtResource("3_kt54i")
+pitch = 64
+start_ticks = 10080
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_4xx5i"]
+script = ExtResource("3_kt54i")
+pitch = 67
+start_ticks = 10320
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_g2yxh"]
+script = ExtResource("3_kt54i")
+pitch = 69
+start_ticks = 10560
+duration_ticks = 240
+
+[sub_resource type="Resource" id="Resource_b30co"]
+script = ExtResource("3_kt54i")
+pitch = 72
+start_ticks = 10800
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_5iwl6"]
+script = ExtResource("3_kt54i")
+pitch = 69
+start_ticks = 11040
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_mrewu"]
+script = ExtResource("3_kt54i")
+pitch = 67
+start_ticks = 11280
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_mnw4u"]
+script = ExtResource("3_kt54i")
+pitch = 65
+start_ticks = 11520
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_28hgw"]
+script = ExtResource("3_kt54i")
+pitch = 67
+start_ticks = 12000
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_qpoe7"]
+script = ExtResource("3_kt54i")
+pitch = 69
+start_ticks = 12240
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_p5syu"]
+script = ExtResource("3_kt54i")
+pitch = 71
+start_ticks = 12480
+duration_ticks = 240
+
+[sub_resource type="Resource" id="Resource_c4pbb"]
+script = ExtResource("3_kt54i")
+pitch = 72
+start_ticks = 12720
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_f66gf"]
+script = ExtResource("3_kt54i")
+pitch = 74
+start_ticks = 12960
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_q1fbx"]
+script = ExtResource("3_kt54i")
+pitch = 72
+start_ticks = 13200
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_1e3ld"]
+script = ExtResource("3_kt54i")
+pitch = 69
+start_ticks = 13440
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_8ea7d"]
+script = ExtResource("3_kt54i")
+pitch = 67
+start_ticks = 13920
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_kjdvf"]
+script = ExtResource("3_kt54i")
+pitch = 65
+start_ticks = 14160
+duration_ticks = 240
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_s3jys"]
+script = ExtResource("3_kt54i")
+pitch = 64
+start_ticks = 14400
+
+[sub_resource type="Resource" id="Resource_g40d2"]
+script = ExtResource("3_kt54i")
+pitch = 69
+start_ticks = 14880
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_8uwv7"]
+resource_name = "Melody"
+script = ExtResource("2_2nkai")
+name = "Melody"
+instrument = 81
+notes = Array[ExtResource("3_kt54i")]([SubResource("Resource_hn1d7"), SubResource("Resource_4tjiv"), SubResource("Resource_vgjqd"), SubResource("Resource_rqnbj"), SubResource("Resource_5dcem"), SubResource("Resource_6crsc"), SubResource("Resource_v4mad"), SubResource("Resource_yilxn"), SubResource("Resource_ei1gq"), SubResource("Resource_x2tld"), SubResource("Resource_trok1"), SubResource("Resource_rx3ok"), SubResource("Resource_57xaf"), SubResource("Resource_falav"), SubResource("Resource_sqe24"), SubResource("Resource_s4b1g"), SubResource("Resource_qfqit"), SubResource("Resource_5305f"), SubResource("Resource_h78ij"), SubResource("Resource_l2bb6"), SubResource("Resource_41gwx"), SubResource("Resource_aunbo"), SubResource("Resource_3gcg1"), SubResource("Resource_f7h81"), SubResource("Resource_3mvjl"), SubResource("Resource_6ewfd"), SubResource("Resource_3j7v2"), SubResource("Resource_4xx5i"), SubResource("Resource_g2yxh"), SubResource("Resource_b30co"), SubResource("Resource_5iwl6"), SubResource("Resource_mrewu"), SubResource("Resource_mnw4u"), SubResource("Resource_28hgw"), SubResource("Resource_qpoe7"), SubResource("Resource_p5syu"), SubResource("Resource_c4pbb"), SubResource("Resource_f66gf"), SubResource("Resource_q1fbx"), SubResource("Resource_1e3ld"), SubResource("Resource_8ea7d"), SubResource("Resource_kjdvf"), SubResource("Resource_s3jys"), SubResource("Resource_g40d2")])
+
+[sub_resource type="Resource" id="Resource_ak8tf"]
+script = ExtResource("3_kt54i")
+pitch = 57
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_j7j55"]
+script = ExtResource("3_kt54i")
+pitch = 50
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_vxvhd"]
+script = ExtResource("3_kt54i")
+pitch = 53
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_wrx7b"]
+script = ExtResource("3_kt54i")
+pitch = 57
+start_ticks = 960
+duration_ticks = 960
+
+[sub_resource type="Resource" id="Resource_m7tit"]
+script = ExtResource("3_kt54i")
+pitch = 50
+start_ticks = 960
+duration_ticks = 960
+
+[sub_resource type="Resource" id="Resource_x3fmg"]
+script = ExtResource("3_kt54i")
+pitch = 53
+start_ticks = 960
+duration_ticks = 960
+
+[sub_resource type="Resource" id="Resource_e3qyu"]
+script = ExtResource("3_kt54i")
+pitch = 59
+start_ticks = 1920
+duration_ticks = 960
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_ktie7"]
+script = ExtResource("3_kt54i")
+pitch = 50
+start_ticks = 1920
+duration_ticks = 960
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_jjqc5"]
+script = ExtResource("3_kt54i")
+pitch = 53
+start_ticks = 1920
+duration_ticks = 960
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_snwwp"]
+script = ExtResource("3_kt54i")
+pitch = 59
+start_ticks = 2880
+
+[sub_resource type="Resource" id="Resource_53qq4"]
+script = ExtResource("3_kt54i")
+pitch = 50
+start_ticks = 2880
+
+[sub_resource type="Resource" id="Resource_2skfn"]
+script = ExtResource("3_kt54i")
+pitch = 53
+start_ticks = 2880
+
+[sub_resource type="Resource" id="Resource_6aaqd"]
+script = ExtResource("3_kt54i")
+pitch = 57
+start_ticks = 3840
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_4xsim"]
+script = ExtResource("3_kt54i")
+pitch = 48
+start_ticks = 3840
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_lio80"]
+script = ExtResource("3_kt54i")
+pitch = 53
+start_ticks = 3840
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_dwjf8"]
+script = ExtResource("3_kt54i")
+pitch = 57
+start_ticks = 4800
+duration_ticks = 960
+
+[sub_resource type="Resource" id="Resource_jpwmy"]
+script = ExtResource("3_kt54i")
+pitch = 48
+start_ticks = 4800
+duration_ticks = 960
+
+[sub_resource type="Resource" id="Resource_h3vwb"]
+script = ExtResource("3_kt54i")
+pitch = 53
+start_ticks = 4800
+duration_ticks = 960
+
+[sub_resource type="Resource" id="Resource_c1r7r"]
+script = ExtResource("3_kt54i")
+pitch = 48
+start_ticks = 5760
+duration_ticks = 960
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_kqqfk"]
+script = ExtResource("3_kt54i")
+pitch = 52
+start_ticks = 5760
+duration_ticks = 960
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_o0684"]
+script = ExtResource("3_kt54i")
+pitch = 55
+start_ticks = 5760
+duration_ticks = 960
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_r53wu"]
+script = ExtResource("3_kt54i")
+pitch = 48
+start_ticks = 6720
+
+[sub_resource type="Resource" id="Resource_tmgkl"]
+script = ExtResource("3_kt54i")
+pitch = 52
+start_ticks = 6720
+
+[sub_resource type="Resource" id="Resource_ajobo"]
+script = ExtResource("3_kt54i")
+pitch = 55
+start_ticks = 6720
+
+[sub_resource type="Resource" id="Resource_tsr3l"]
+script = ExtResource("3_kt54i")
+pitch = 57
+start_ticks = 8160
+duration_ticks = 960
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_30qk3"]
+script = ExtResource("3_kt54i")
+pitch = 50
+start_ticks = 8160
+duration_ticks = 960
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_ej0jk"]
+script = ExtResource("3_kt54i")
+pitch = 53
+start_ticks = 8160
+duration_ticks = 960
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_f50sm"]
+script = ExtResource("3_kt54i")
+pitch = 57
+start_ticks = 9120
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_6y1e3"]
+script = ExtResource("3_kt54i")
+pitch = 50
+start_ticks = 9120
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_q21ga"]
+script = ExtResource("3_kt54i")
+pitch = 53
+start_ticks = 9120
+velocity = 96
+
+[sub_resource type="Resource" id="Resource_8f1gc"]
+script = ExtResource("3_kt54i")
+pitch = 57
+start_ticks = 9600
+duration_ticks = 960
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_of446"]
+script = ExtResource("3_kt54i")
+pitch = 48
+start_ticks = 9600
+duration_ticks = 960
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_rv0d3"]
+script = ExtResource("3_kt54i")
+pitch = 52
+start_ticks = 9600
+duration_ticks = 960
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_tnwvt"]
+script = ExtResource("3_kt54i")
+pitch = 57
+start_ticks = 10560
+
+[sub_resource type="Resource" id="Resource_uejst"]
+script = ExtResource("3_kt54i")
+pitch = 48
+start_ticks = 10560
+
+[sub_resource type="Resource" id="Resource_fpyi2"]
+script = ExtResource("3_kt54i")
+pitch = 52
+start_ticks = 10560
+
+[sub_resource type="Resource" id="Resource_0qid4"]
+script = ExtResource("3_kt54i")
+pitch = 59
+start_ticks = 11520
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_lr8kj"]
+script = ExtResource("3_kt54i")
+pitch = 50
+start_ticks = 11520
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_3oj1x"]
+script = ExtResource("3_kt54i")
+pitch = 53
+start_ticks = 11520
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_tsv44"]
+script = ExtResource("3_kt54i")
+pitch = 59
+start_ticks = 12480
+duration_ticks = 960
+
+[sub_resource type="Resource" id="Resource_ty4di"]
+script = ExtResource("3_kt54i")
+pitch = 50
+start_ticks = 12480
+duration_ticks = 960
+
+[sub_resource type="Resource" id="Resource_vihdr"]
+script = ExtResource("3_kt54i")
+pitch = 53
+start_ticks = 12480
+duration_ticks = 960
+
+[sub_resource type="Resource" id="Resource_c0uju"]
+script = ExtResource("3_kt54i")
+pitch = 57
+start_ticks = 13440
+duration_ticks = 960
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_0bdbw"]
+script = ExtResource("3_kt54i")
+pitch = 49
+start_ticks = 13440
+duration_ticks = 960
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_6k1j4"]
+script = ExtResource("3_kt54i")
+pitch = 52
+start_ticks = 13440
+duration_ticks = 960
+velocity = 110
+
+[sub_resource type="Resource" id="Resource_be5kb"]
+script = ExtResource("3_kt54i")
+pitch = 57
+start_ticks = 14400
+
+[sub_resource type="Resource" id="Resource_0v8cw"]
+script = ExtResource("3_kt54i")
+pitch = 49
+start_ticks = 14400
+
+[sub_resource type="Resource" id="Resource_qjsw5"]
+script = ExtResource("3_kt54i")
+pitch = 52
+start_ticks = 14400
+
+[sub_resource type="Resource" id="Resource_ghfb7"]
+resource_name = "Harmony"
+script = ExtResource("2_2nkai")
+name = "Harmony"
+channel = 1
+instrument = 49
+notes = Array[ExtResource("3_kt54i")]([SubResource("Resource_ak8tf"), SubResource("Resource_j7j55"), SubResource("Resource_vxvhd"), SubResource("Resource_wrx7b"), SubResource("Resource_m7tit"), SubResource("Resource_x3fmg"), SubResource("Resource_e3qyu"), SubResource("Resource_ktie7"), SubResource("Resource_jjqc5"), SubResource("Resource_snwwp"), SubResource("Resource_53qq4"), SubResource("Resource_2skfn"), SubResource("Resource_6aaqd"), SubResource("Resource_4xsim"), SubResource("Resource_lio80"), SubResource("Resource_dwjf8"), SubResource("Resource_jpwmy"), SubResource("Resource_h3vwb"), SubResource("Resource_c1r7r"), SubResource("Resource_kqqfk"), SubResource("Resource_o0684"), SubResource("Resource_r53wu"), SubResource("Resource_tmgkl"), SubResource("Resource_ajobo"), SubResource("Resource_tsr3l"), SubResource("Resource_30qk3"), SubResource("Resource_ej0jk"), SubResource("Resource_f50sm"), SubResource("Resource_6y1e3"), SubResource("Resource_q21ga"), SubResource("Resource_8f1gc"), SubResource("Resource_of446"), SubResource("Resource_rv0d3"), SubResource("Resource_tnwvt"), SubResource("Resource_uejst"), SubResource("Resource_fpyi2"), SubResource("Resource_0qid4"), SubResource("Resource_lr8kj"), SubResource("Resource_3oj1x"), SubResource("Resource_tsv44"), SubResource("Resource_ty4di"), SubResource("Resource_vihdr"), SubResource("Resource_c0uju"), SubResource("Resource_0bdbw"), SubResource("Resource_6k1j4"), SubResource("Resource_be5kb"), SubResource("Resource_0v8cw"), SubResource("Resource_qjsw5")])
+
+[resource]
+script = ExtResource("1_ejady")
+tempo = 150
+tracks = Array[ExtResource("2_2nkai")]([SubResource("Resource_8uwv7"), SubResource("Resource_ghfb7")])
+tempo_events = Array[Dictionary]([{
+"bpm": 150,
+"time_ticks": 0
+}])
+program_events = Array[Dictionary]([{
+"channel": 0,
+"preset_index": 81,
+"time_ticks": 0
+}, {
+"channel": 1,
+"preset_index": 49,
+"time_ticks": 0
+}])

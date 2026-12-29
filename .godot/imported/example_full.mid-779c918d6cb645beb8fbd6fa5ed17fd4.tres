@@ -1,0 +1,410 @@
+[gd_resource type="Resource" script_class="MidiResource" format=3]
+
+[ext_resource type="Script" uid="uid://bn17trpusq8ta" path="res://addons/clef/midi_resource.gd" id="1_2y8rq"]
+[ext_resource type="Script" uid="uid://d3w2mtlxd722i" path="res://addons/clef/midi_resources/track_resource.gd" id="2_tuwye"]
+[ext_resource type="Script" uid="uid://bpggrhotcxwm2" path="res://addons/clef/midi_resources/note_resource.gd" id="3_tmfmt"]
+
+[sub_resource type="Resource" id="Resource_gaimi"]
+script = ExtResource("3_tmfmt")
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_iymqq"]
+script = ExtResource("3_tmfmt")
+pitch = 64
+start_ticks = 560
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_l86x3"]
+script = ExtResource("3_tmfmt")
+pitch = 67
+start_ticks = 1120
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_b1wgo"]
+script = ExtResource("3_tmfmt")
+pitch = 69
+start_ticks = 1680
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_867vh"]
+script = ExtResource("3_tmfmt")
+pitch = 67
+start_ticks = 2240
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_uueeo"]
+script = ExtResource("3_tmfmt")
+pitch = 64
+start_ticks = 2800
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_u74qp"]
+script = ExtResource("3_tmfmt")
+start_ticks = 3360
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_5islu"]
+script = ExtResource("3_tmfmt")
+start_ticks = 3920
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_gi7un"]
+script = ExtResource("3_tmfmt")
+pitch = 62
+start_ticks = 4480
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_tdjwq"]
+script = ExtResource("3_tmfmt")
+pitch = 64
+start_ticks = 5040
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_wadb6"]
+script = ExtResource("3_tmfmt")
+pitch = 67
+start_ticks = 5600
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_oc406"]
+script = ExtResource("3_tmfmt")
+pitch = 69
+start_ticks = 6160
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_6hyjy"]
+script = ExtResource("3_tmfmt")
+pitch = 67
+start_ticks = 6720
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_drgx3"]
+script = ExtResource("3_tmfmt")
+pitch = 64
+start_ticks = 7280
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_0ieg0"]
+script = ExtResource("3_tmfmt")
+pitch = 62
+start_ticks = 7840
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_mh6lp"]
+script = ExtResource("3_tmfmt")
+start_ticks = 8400
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_fkddd"]
+resource_name = "Melody (Square Wave)"
+script = ExtResource("2_tuwye")
+name = "Melody (Square Wave)"
+instrument = 80
+notes = Array[ExtResource("3_tmfmt")]([SubResource("Resource_gaimi"), SubResource("Resource_iymqq"), SubResource("Resource_l86x3"), SubResource("Resource_b1wgo"), SubResource("Resource_867vh"), SubResource("Resource_uueeo"), SubResource("Resource_u74qp"), SubResource("Resource_5islu"), SubResource("Resource_gi7un"), SubResource("Resource_tdjwq"), SubResource("Resource_wadb6"), SubResource("Resource_oc406"), SubResource("Resource_6hyjy"), SubResource("Resource_drgx3"), SubResource("Resource_0ieg0"), SubResource("Resource_mh6lp")])
+cc_events = Array[Dictionary]([{
+"controller": 7,
+"time_ticks": 0,
+"value": 100
+}, {
+"controller": 7,
+"time_ticks": 4480,
+"value": 80
+}, {
+"controller": 7,
+"time_ticks": 8960,
+"value": 60
+}])
+pitch_bend_events = Array[Dictionary]([{
+"time_ticks": 3920,
+"value": 8704
+}, {
+"time_ticks": 4480,
+"value": 8192
+}])
+
+[sub_resource type="Resource" id="Resource_qihx8"]
+script = ExtResource("3_tmfmt")
+pitch = 48
+duration_ticks = 2240
+velocity = 90
+
+[sub_resource type="Resource" id="Resource_juxcr"]
+script = ExtResource("3_tmfmt")
+pitch = 48
+start_ticks = 2240
+duration_ticks = 2240
+velocity = 90
+
+[sub_resource type="Resource" id="Resource_7nyw0"]
+script = ExtResource("3_tmfmt")
+pitch = 50
+start_ticks = 4480
+duration_ticks = 2240
+velocity = 90
+
+[sub_resource type="Resource" id="Resource_7gjqu"]
+script = ExtResource("3_tmfmt")
+pitch = 48
+start_ticks = 6720
+duration_ticks = 2240
+velocity = 90
+
+[sub_resource type="Resource" id="Resource_x583n"]
+resource_name = "Bass (Synth Bass 2)"
+script = ExtResource("2_tuwye")
+name = "Bass (Synth Bass 2)"
+channel = 1
+instrument = 39
+notes = Array[ExtResource("3_tmfmt")]([SubResource("Resource_qihx8"), SubResource("Resource_juxcr"), SubResource("Resource_7nyw0"), SubResource("Resource_7gjqu")])
+cc_events = Array[Dictionary]([{
+"controller": 10,
+"time_ticks": 0,
+"value": 64
+}])
+
+[sub_resource type="Resource" id="Resource_bdexb"]
+script = ExtResource("3_tmfmt")
+pitch = 48
+duration_ticks = 2240
+velocity = 70
+
+[sub_resource type="Resource" id="Resource_4migp"]
+script = ExtResource("3_tmfmt")
+pitch = 52
+duration_ticks = 2240
+velocity = 70
+
+[sub_resource type="Resource" id="Resource_uq8nh"]
+script = ExtResource("3_tmfmt")
+pitch = 55
+duration_ticks = 2240
+velocity = 70
+
+[sub_resource type="Resource" id="Resource_e6g5i"]
+script = ExtResource("3_tmfmt")
+pitch = 48
+start_ticks = 2240
+duration_ticks = 2240
+velocity = 70
+
+[sub_resource type="Resource" id="Resource_lcsl0"]
+script = ExtResource("3_tmfmt")
+pitch = 52
+start_ticks = 2240
+duration_ticks = 2240
+velocity = 70
+
+[sub_resource type="Resource" id="Resource_v0s17"]
+script = ExtResource("3_tmfmt")
+pitch = 55
+start_ticks = 2240
+duration_ticks = 2240
+velocity = 70
+
+[sub_resource type="Resource" id="Resource_p1y2e"]
+script = ExtResource("3_tmfmt")
+pitch = 50
+start_ticks = 4480
+duration_ticks = 2240
+velocity = 70
+
+[sub_resource type="Resource" id="Resource_fwtd8"]
+script = ExtResource("3_tmfmt")
+pitch = 53
+start_ticks = 4480
+duration_ticks = 2240
+velocity = 70
+
+[sub_resource type="Resource" id="Resource_ai7bn"]
+script = ExtResource("3_tmfmt")
+pitch = 57
+start_ticks = 4480
+duration_ticks = 2240
+velocity = 70
+
+[sub_resource type="Resource" id="Resource_iy1hm"]
+script = ExtResource("3_tmfmt")
+pitch = 48
+start_ticks = 6720
+duration_ticks = 2240
+velocity = 70
+
+[sub_resource type="Resource" id="Resource_ivx7x"]
+script = ExtResource("3_tmfmt")
+pitch = 52
+start_ticks = 6720
+duration_ticks = 2240
+velocity = 70
+
+[sub_resource type="Resource" id="Resource_tadcb"]
+script = ExtResource("3_tmfmt")
+pitch = 55
+start_ticks = 6720
+duration_ticks = 2240
+velocity = 70
+
+[sub_resource type="Resource" id="Resource_ie662"]
+resource_name = "Pad (Voice Pad)"
+script = ExtResource("2_tuwye")
+name = "Pad (Voice Pad)"
+channel = 2
+instrument = 91
+notes = Array[ExtResource("3_tmfmt")]([SubResource("Resource_bdexb"), SubResource("Resource_4migp"), SubResource("Resource_uq8nh"), SubResource("Resource_e6g5i"), SubResource("Resource_lcsl0"), SubResource("Resource_v0s17"), SubResource("Resource_p1y2e"), SubResource("Resource_fwtd8"), SubResource("Resource_ai7bn"), SubResource("Resource_iy1hm"), SubResource("Resource_ivx7x"), SubResource("Resource_tadcb")])
+
+[sub_resource type="Resource" id="Resource_cbw8i"]
+script = ExtResource("3_tmfmt")
+pitch = 36
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_hvax6"]
+script = ExtResource("3_tmfmt")
+pitch = 42
+start_ticks = 560
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_x08wh"]
+script = ExtResource("3_tmfmt")
+pitch = 38
+start_ticks = 1120
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_7epgb"]
+script = ExtResource("3_tmfmt")
+pitch = 42
+start_ticks = 1680
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_gre21"]
+script = ExtResource("3_tmfmt")
+pitch = 36
+start_ticks = 2240
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_0kd2o"]
+script = ExtResource("3_tmfmt")
+pitch = 42
+start_ticks = 2800
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_xg6u7"]
+script = ExtResource("3_tmfmt")
+pitch = 38
+start_ticks = 3360
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_cmix0"]
+script = ExtResource("3_tmfmt")
+pitch = 42
+start_ticks = 3920
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_hsaw6"]
+script = ExtResource("3_tmfmt")
+pitch = 36
+start_ticks = 4480
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_mwfho"]
+script = ExtResource("3_tmfmt")
+pitch = 42
+start_ticks = 5040
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_0mstn"]
+script = ExtResource("3_tmfmt")
+pitch = 38
+start_ticks = 5600
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_4muls"]
+script = ExtResource("3_tmfmt")
+pitch = 42
+start_ticks = 6160
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_w4d7j"]
+script = ExtResource("3_tmfmt")
+pitch = 36
+start_ticks = 6720
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_orgsn"]
+script = ExtResource("3_tmfmt")
+pitch = 42
+start_ticks = 7280
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_oh0kv"]
+script = ExtResource("3_tmfmt")
+pitch = 38
+start_ticks = 7840
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_h8d73"]
+script = ExtResource("3_tmfmt")
+pitch = 42
+start_ticks = 8400
+duration_ticks = 560
+
+[sub_resource type="Resource" id="Resource_rmv6x"]
+resource_name = "Drums (GM Kit)"
+script = ExtResource("2_tuwye")
+name = "Drums (GM Kit)"
+channel = 9
+notes = Array[ExtResource("3_tmfmt")]([SubResource("Resource_cbw8i"), SubResource("Resource_hvax6"), SubResource("Resource_x08wh"), SubResource("Resource_7epgb"), SubResource("Resource_gre21"), SubResource("Resource_0kd2o"), SubResource("Resource_xg6u7"), SubResource("Resource_cmix0"), SubResource("Resource_hsaw6"), SubResource("Resource_mwfho"), SubResource("Resource_0mstn"), SubResource("Resource_4muls"), SubResource("Resource_w4d7j"), SubResource("Resource_orgsn"), SubResource("Resource_oh0kv"), SubResource("Resource_h8d73")])
+
+[resource]
+script = ExtResource("1_2y8rq")
+tempo = 140
+tracks = Array[ExtResource("2_tuwye")]([SubResource("Resource_fkddd"), SubResource("Resource_x583n"), SubResource("Resource_ie662"), SubResource("Resource_rmv6x")])
+tempo_events = Array[Dictionary]([{
+"bpm": 140,
+"time_ticks": 0
+}])
+cc_events = Array[Dictionary]([{
+"channel": 0,
+"controller": 7,
+"time_ticks": 0,
+"value": 100
+}, {
+"channel": 0,
+"controller": 7,
+"time_ticks": 4480,
+"value": 80
+}, {
+"channel": 0,
+"controller": 7,
+"time_ticks": 8960,
+"value": 60
+}, {
+"channel": 1,
+"controller": 10,
+"time_ticks": 0,
+"value": 64
+}])
+pitch_bend_events = Array[Dictionary]([{
+"channel": 0,
+"time_ticks": 3920,
+"value": 8704
+}, {
+"channel": 0,
+"time_ticks": 4480,
+"value": 8192
+}])
+program_events = Array[Dictionary]([{
+"channel": 0,
+"preset_index": 80,
+"time_ticks": 0
+}, {
+"channel": 1,
+"preset_index": 39,
+"time_ticks": 0
+}, {
+"channel": 2,
+"preset_index": 91,
+"time_ticks": 0
+}, {
+"channel": 9,
+"preset_index": 0,
+"time_ticks": 0
+}])
